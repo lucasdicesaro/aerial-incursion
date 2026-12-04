@@ -7,6 +7,11 @@ every shape, every sample and the single favicon are generated in code.
 
 **Play it:** https://lucasdicesaro.github.io/aerial-incursion/
 
+![A guyed radio mast coming down after a missile parted its tensors](docs/mast-falling.gif)
+
+*Seventy metres of guyed steel going over. The tensors part, and the mast comes down under its own weight —
+a uniform rod pivoting about its foot, so it hardly seems to move for the first few seconds.*
+
 ## Vibecoding
 
 This is a vibecoding project. It was written conversationally with an LLM coding agent
