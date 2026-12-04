@@ -98,6 +98,14 @@ Two things kill you that nothing shoots:
   they give up tracking past 26 — so the part of the sky they cannot reach is exactly the part you cannot
   live in.
 
+## A pass over the lakes
+
+![A high pass coming down onto a lake under anti-aircraft fire](docs/low-pass.gif)
+
+*Opening at 23 units, where the gun crews have all but lost you and the land below has gone to fog, then down
+onto the water. A battery walks tracer up at the ship the whole way, searchlights sweep from the installations,
+and the lake carries the hills and whatever is standing near it upside down, clipped to the water's own edge.*
+
 ## Graphics techniques
 
 All Canvas 2D, all per frame, no WebGL and no matrix library.
