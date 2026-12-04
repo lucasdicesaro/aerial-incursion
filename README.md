@@ -53,6 +53,51 @@ matters far less than understanding what you are drawing. The game takes that li
 Aircraft can only be swapped on the title screen — changing the airframe mid-flight meant
 the hull you were about to hit something with was not the hull the collision box came from.
 
+## Objective and scoring
+
+There is no win condition and no end: you fly until the ground, a shell or the cold gets you, and the run is
+what you did on the way. The relay masts are the point — the thing the invasion is about — and everything else
+in the airspace is in your way or in your favour.
+
+| Target | Score | Also gives |
+|---|---|---|
+| Relay mast (the objective) | 100 | +2 missiles, +1 recovery charge |
+| Drone in the lane | 10 | — |
+| Aircraft crossing high up | 50 | — |
+| Incoming missile, shot down | 25 | — |
+
+Guns and missiles score the same for the same target. Ground clutter — pines, pylons, silos, gun pits, the
+guyed broadcast masts — scores nothing at all; blow it up because it is shooting at you, or because it is
+there. The panel also counts DISTANCE, which only ever goes up.
+
+## Staying alive
+
+Being shot, or icing up, does not end the run on its own. Four systems decide how long you last, and all four
+read off the instrument panel:
+
+- **Recovery charges.** You start a run with 2 and can hold 4. Shot down or frozen, the ship enters `falling`
+  — mash `R` to pull out, 0.14 of the bar per press against a 0.45/s decay, so hesitating costs you the climb.
+  Coming out spends a charge and buys 5 seconds of immunity. Out of charges and still falling means ejecting,
+  and the seat locks the controls for 10 seconds before a new run will start.
+- **Break energy.** Double-tap `W` `S` `A` `D` to throw the ship out of the way of what is already in the air.
+  Each break costs exactly a third of the bar — three from full — and regenerates at a third per 25 seconds,
+  which is slow enough that the third one is a decision.
+- **Guns and missiles.** 40 rounds on the counter, about a second and a half of holding the trigger down,
+  back at 14 a second. Held down it drains far faster than it refills, so a long burst leaves you sputtering.
+  Missiles are 6, and there is no regeneration — only relay kills and supply drops put them back.
+- **Supply drops.** A crate under a parachute, drifting down through the airspace. Fly through one for
+  +1 recovery charge, +1 missile and half a break bar. Let it reach the water and it sinks.
+
+Two things kill you that nothing shoots:
+
+- **The ground.** Below 1.0 of clearance the PULL UP lamp lights and the warning tone starts, quickening as
+  the gap closes. A hull that hits does not bounce — it digs in and drags, and how far it gets depends on the
+  slope it struck.
+- **The cold.** There is no ceiling, but above 30 units frost creeps across the canopy, and when it covers you
+  the wings stop flying. The gun crews lose you gradually on the way up — the stream opens out past 16 and
+  they give up tracking past 26 — so the part of the sky they cannot reach is exactly the part you cannot
+  live in.
+
 ## Graphics techniques
 
 All Canvas 2D, all per frame, no WebGL and no matrix library.
@@ -102,3 +147,12 @@ sh checks/run.sh
 - `paint-order.js` — a hill still hides what is behind it when the view is turned.
 - `view-pivot.js` — the view turn pivots on the ship, is a real rotation, and the land keeps covering the screen.
 - `view-pitch.js` — the arrows pitch the view the same way they swing it, and the skyline comes along.
+
+## Browser
+
+Keyboard only, and the canvas is a fixed 800×800 — there is no touch control and no responsive layout, so it
+does not work on a phone. Needs the Web Audio API for sound; everything else is Canvas 2D.
+
+## License
+
+[MIT](LICENSE).
