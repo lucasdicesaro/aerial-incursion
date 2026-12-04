@@ -113,8 +113,9 @@ water's own edge.*
 ![A transport releasing a crate under a parachute, caught in the air](docs/supply-drop.gif)
 
 *Crates do not appear out of thin air: a transport runs in above your cruising height, crosses the lane and
-lets one go. From there it is yours to catch — fly the ship through it in the air for a recovery charge, a
-missile and half a break bar. Miss it and it keeps coming down; let it reach the water and it sinks.*
+lets one go. From there it is yours to catch — come up underneath it and fly through it in the air for a
+recovery charge, a missile and half a break bar. Miss it and it keeps coming down; let it reach the water
+and it sinks.*
 
 ## Graphics techniques
 
