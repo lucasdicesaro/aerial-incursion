@@ -9,8 +9,9 @@ every shape, every sample and the single favicon are generated in code.
 
 ![A guyed radio mast coming down after a missile parted its tensors](docs/mast-falling.gif)
 
-*Seventy metres of guyed steel going over. The tensors part, and the mast comes down under its own weight —
-a uniform rod pivoting about its foot, so it hardly seems to move for the first few seconds.*
+*Seventy metres of guyed steel going over, start to finish. The tensors part, and the mast comes down under
+its own weight — a uniform rod pivoting about its foot, so it hardly seems to move at first and arrives all at
+once. Where it lands is read off the terrain, not assumed to be flat: on a slope it stops against the hillside.*
 
 ## Vibecoding
 
